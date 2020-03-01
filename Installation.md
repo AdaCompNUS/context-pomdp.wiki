@@ -32,7 +32,7 @@ cd catkin_ws
 catkin config --merge-devel
 catkin build
 ```
-#### 2.5 Fetch the full repository
+#### 2.3 Fetch the full repository
 Run
 ```
 cd ~/catkin_ws/src
@@ -45,7 +45,7 @@ rm -r Context-POMDP
 ```
 Now all ROS packages should be in `~/catkin_ws/src`.
 
-#### <a name="fetchrepo"></a>2.6 Compile the repository
+#### <a name="fetchrepo"></a>2.4 Compile the repository
 Compile packages in the workspace:
 ```
 cd ~/catkin_ws
