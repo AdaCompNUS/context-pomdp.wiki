@@ -1,5 +1,3 @@
-The current repository is in progress of migrating from the Unity pedestrian simulator to SUMMIT. Some modules like the neural networks learner package are still for the old Unity simulator. For now, one can use the [existing pedestrian datasets](https://www.dropbox.com/s/bl093sneceu40fe/ped_datasets.zip?dl=0) to test imitation learning. This repository implements the full LeTS-Drive pipeline, you can easily downgrade it to perform stand-alone imitation learning or POMDP planning.
-
 ### 1 Pre-requisites
 Install [CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive) (Note: you need to follow the [official guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a successful installation.)
 
