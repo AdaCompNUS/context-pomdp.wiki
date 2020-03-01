@@ -1,4 +1,4 @@
-## 1. Regular Usage
+# 1. Regular Usage
 
 To launch the Context-POMDP planner, simply use the following commands:
 ```
@@ -24,7 +24,7 @@ By setting it to `0`, `experiment_summit.sh` will not launch SUMMIT. This requir
 
 By setting `record_bag` to 1, `experiment_summit.sh` will record a ROS bag for each trials it executes. 
 
-## 2. Usage in a Server
+# 2. Usage in a Server
 We have provided dockers images to conveniently launch Context-POMDP in servers for batch experiments without the need to setup independencies in the actual system.
 
 ## 2.1. Get the Setup Docker Image
@@ -53,7 +53,7 @@ docker pull cppmayo/melodic_cuda10_1_cudnn7_libtorch_opencv4_ws
 ```
 
 ## 2.4. Launch the Driving Pipeline
-The [server_pipline.py](./scripts/server_pipline.py) script supports using the system with Docker. 
+The [server_pipline.py](../scripts/server_pipline.py) script supports using the system with Docker. 
 
 The script will first launch the Execution docker container then mount three folders to this container:
 * `~/catkin_ws`: for accessing your catkin workspace inside the docker container.
