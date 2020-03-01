@@ -7,13 +7,13 @@ cd ~/catkin_ws/src/scripts
 ```
 The first four arguments are compulsory. 
 
-Setting `gpu_id` tells `experiment_summit.sh` to use the corresponding GPU for the HyP-DESPOT planner.
+Setting `gpu_id` tells `experiment_summit.sh` to use the corresponding GPU for SUMMIT and the HyP-DESPOT planner.
 
 `start_round` and `end_round` set the starting and the ending episode for the experiment.
 
 For example, executing:
 ```
-./experiment_summit.sh 0 0 9 2000 1 0
+./experiment_summit.sh 0 0 9 2000
 ```
 means to run 10 episodes with GPU 0 using SUMMIT port (CARLA port) 2000.
 
