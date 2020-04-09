@@ -49,9 +49,7 @@ Download the [SUMMIT simultator](https://github.com/AdaCompNUS/summit.git). Comp
 
 ---
 **NOTE**
-
 For now, the current implementation explicitly uses this `~/summit` to find the simulator. So stick to the path for SUMMIT installation.
-
 ---
 
 
