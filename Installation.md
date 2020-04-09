@@ -8,11 +8,6 @@ Make sure that your apt-get functions properly. Run:
 ```
 sudo apt-get update
 ```
-If you see an error like "The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 6ED91CA3AC1160CD". It is the Nvidia-docker2 apt-key expired. You will need to run the following line to reactivate the key:
-```
-curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
-  sudo apt-key add -
-```
 #### 2.1 Install ros-melodic
 To install ROS Melodic, run
 ```
