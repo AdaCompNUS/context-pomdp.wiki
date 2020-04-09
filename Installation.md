@@ -48,8 +48,10 @@ source ~/catkin_ws/devel/setup.bash
 Download the [SUMMIT simultator](https://github.com/AdaCompNUS/summit.git). Compile from source or download a statble release. Install the simulator to `~/summit`. 
 
 ---
+
 **NOTE**
 For now, the current implementation explicitly uses this `~/summit` to find the simulator. So stick to the path for SUMMIT installation.
+
 ---
 
 
