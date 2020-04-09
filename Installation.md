@@ -2,7 +2,7 @@
 Install [CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive) (Note: you need to follow the [official guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a successful installation.)
 
 ### 2 Setup Dependencies
-Download all bash scripts in the [setup](https://github.com/AdaCompNUS/Crowd-Driving/tree/mix_data/setup) folder (note: not the full repo). Then, go through the following steps to set up the dependencies:
+Download all bash scripts in the [setup](https://github.com/AdaCompNUS/context-pomdp/tree/master/setup) folder (note: not the full repo). Then, go through the following steps to set up the dependencies:
 #### 2.0 Check your apt-get
 Make sure that your apt-get functions properly. Run:
 ```
