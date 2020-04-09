@@ -14,7 +14,7 @@ This repo is developed with ros-melodic and Ubuntu 18.04. You can install ROS Me
 catkin_tools is used for code building in this package instead of the default catkin_make that comes with ROS. Follow the [official instructions](https://catkin-tools.readthedocs.io/en/latest/installing.html) to install it.
 
 #### 2.3 Install Python dependencies
-Fetch the requirements.txt [Python2](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/requirements_python2.txt) and [Python3](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/requirements_python3.txt) and install them using
+Fetch the requirements for [Python2](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/requirements_python2.txt) and [Python3](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/requirements_python3.txt) and install them using
 ```
 pip/pip3 install -r requirements_python2/3.txt
 ```
