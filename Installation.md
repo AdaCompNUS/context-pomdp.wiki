@@ -2,22 +2,13 @@
 Install [CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive) (Note: you need to follow the [official guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a successful installation.)
 
 ### 2 Setup Dependencies
-Download the `install_ros_melodic.sh` scripts in the [setup](https://github.com/AdaCompNUS/context-pomdp/tree/master/setup) folder (note: not the full repo). Then, go through the following steps to set up the dependencies:
 #### 2.0 Check your apt-get
 Make sure that your apt-get functions properly. Run:
 ```
 sudo apt-get update
 ```
 #### 2.1 Install ros-melodic
-To install ROS Melodic, run
-```
-sudo bash install_ros_melodic.sh
-```
-Then add the following line to the end of `~/.bashrc`:
-```
-source /opt/ros/melodic/setup.bash
-```
-Logout and login again into your account. Then type `roscd` to validate the installation. The command should navigate you to `/opt/ros/melodic/`.
+This repo is developed with ros-melodic and Ubuntu 18.04. You can install ROS Melodic following the [official guide](http://wiki.ros.org/melodic/Installation/Ubuntu) or using this [script](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/install_ros_melodic.sh).
 
 #### 2.2 Prepare the catkin workspace
 Run
