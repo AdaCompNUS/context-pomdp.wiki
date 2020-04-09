@@ -19,7 +19,7 @@ Fetch the requirements.txt [Python2](https://github.com/AdaCompNUS/context-pomdp
 pip/pip3 install -r requirements_python2/3.txt
 ```
 
-#### 2.3 Prepare the catkin workspace
+#### 2.4 Prepare the catkin workspace
 Run
 ```
 cd && mkdir -p catkin_ws/src
@@ -27,7 +27,7 @@ cd catkin_ws
 catkin config --merge-devel
 catkin build
 ```
-#### 2.4 Fetch the full repository
+#### 2.5 Fetch the full repository
 Run
 ```
 cd ~/catkin_ws/src
