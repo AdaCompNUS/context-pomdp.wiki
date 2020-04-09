@@ -2,11 +2,14 @@
 Install [CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive) (Note: you need to follow the [official guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a successful installation.)
 
 ### 2 Setup Dependencies
-#### 2.0 Check your apt-get
+#### 2.0 Check your apt-get and Python version
 Make sure that your apt-get functions properly. Run:
 ```
 sudo apt-get update
 ```
+
+If you have directly downloaded the release package of SUMMIT, you will need to check the supported Python versions by checking the `.egg` files under `~/summit/PythonAPI/carla/dist`. Then you need to ensure that your system is using the same versions by default.
+
 #### 2.1 Install ros-melodic
 This repo is developed with ros-melodic and Ubuntu 18.04. You can install ROS Melodic following the [official guide](http://wiki.ros.org/melodic/Installation/Ubuntu) or using this [script](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/install_ros_melodic.sh).
 
@@ -18,11 +21,6 @@ Fetch the requirements for [Python2](https://github.com/AdaCompNUS/context-pomdp
 ```
 pip/pip3 install -r requirements_python2/3.txt
 ```
----
-
-**Note** If you have directly downloaded the release package of SUMMIT, you will need to check the supported Python versions by checking the `.egg` files under `~/summit/PythonAPI/carla/dist`.
-
----
 #### 2.4 Prepare the catkin workspace
 Run
 ```
