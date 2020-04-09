@@ -20,7 +20,7 @@ pip/pip3 install -r requirements_python2/3.txt
 ```
 ---
 
-**Note** If you directly downloaded the release packages, you will need to check the supported Python versions by  checking the `.egg` files under `~/summit/PythonAPI/carla/dist`.
+**Note** If you have directly downloaded the release package of SUMMIT, you will need to check the supported Python versions by checking the `.egg` files under `~/summit/PythonAPI/carla/dist`.
 
 ---
 #### 2.4 Prepare the catkin workspace
