@@ -18,7 +18,11 @@ Fetch the requirements.txt [Python2](https://github.com/AdaCompNUS/context-pomdp
 ```
 pip/pip3 install -r requirements_python2/3.txt
 ```
+---
 
+**Note** If you directly downloaded the release packages, you will need to check the supported Python versions by  checking the `.egg` files under `~/summit/PythonAPI/carla/dist`.
+
+---
 #### 2.4 Prepare the catkin workspace
 Run
 ```
