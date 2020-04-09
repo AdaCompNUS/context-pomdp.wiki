@@ -10,8 +10,8 @@ sudo apt-get update
 
 If you have directly downloaded the release package of SUMMIT, you will need to check the supported Python versions by checking the `.egg` files under `~/summit/PythonAPI/carla/dist`. Then you need to ensure that your system is using the same versions by default.
 
-#### 2.1 Install ros-melodic
-This repo is developed with ros-melodic and Ubuntu 18.04. You can install ROS Melodic following the [official guide](http://wiki.ros.org/melodic/Installation/Ubuntu) or using this [script](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/install_ros_melodic.sh).
+#### 2.1 Install ROS-Melodic
+This repo is developed with ROS-Melodic and Ubuntu 18.04. You can install ROS Melodic following the [official guide](http://wiki.ros.org/melodic/Installation/Ubuntu) or using this [script](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/install_ros_melodic.sh).
 
 #### 2.2 Install catkin_tools
 catkin_tools is used for code building in this package instead of the default catkin_make that comes with ROS. Follow the [official instructions](https://catkin-tools.readthedocs.io/en/latest/installing.html) to install it.
