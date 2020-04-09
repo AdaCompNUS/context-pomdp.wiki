@@ -26,10 +26,9 @@ Run
 ```
 cd ~/catkin_ws/src
 git clone https://github.com/AdaCompNUS/Context-POMDP.git
-cd Context-POMDP 
-cd ..
 mv Context-POMDP/* .
 mv Context-POMDP/.git .
+mv Context-POMDP/.gitignore .
 rm -r Context-POMDP
 ```
 Now all ROS packages should be in `~/catkin_ws/src`.
