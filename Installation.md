@@ -10,7 +10,10 @@ sudo apt-get update
 #### 2.1 Install ros-melodic
 This repo is developed with ros-melodic and Ubuntu 18.04. You can install ROS Melodic following the [official guide](http://wiki.ros.org/melodic/Installation/Ubuntu) or using this [script](https://github.com/AdaCompNUS/context-pomdp/blob/master/setup/install_ros_melodic.sh).
 
-#### 2.2 Prepare the catkin workspace
+#### 2.3 Install catkin_tools
+catkin_tools is used for code building in this package instead of the default catkin_make that comes with ROS. Follow the [official instructions](https://catkin-tools.readthedocs.io/en/latest/installing.html) to install it.
+
+#### 2.3 Prepare the catkin workspace
 Run
 ```
 cd && mkdir -p catkin_ws/src
@@ -18,7 +21,7 @@ cd catkin_ws
 catkin config --merge-devel
 catkin build
 ```
-#### 2.3 Fetch the full repository
+#### 2.4 Fetch the full repository
 Run
 ```
 cd ~/catkin_ws/src
