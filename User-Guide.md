@@ -3,26 +3,24 @@
 To launch the Context-POMDP planner, simply use the following commands:
 ```
 cd ~/catkin_ws/src/scripts
-./experiment_summit.sh [gpu_id] [start_round] [end_round(inclusive)] [carla_portal, e.g. 2000] [launch_sim = 1] [record_bag]
+./experiment_summit.sh [arguments]
 ```
-The first four arguments are compulsory. 
 
-Setting `gpu_id` tells `experiment_summit.sh` to use the corresponding GPU for SUMMIT and the HyP-DESPOT planner.
-
-`start_round` and `end_round` set the starting and the ending episode for the experiment.
-
-For example, executing:
+The `experiment_summit.sh` script supports the following arguments:
+```bash
+    mode=$1 # driving mode: joint_pomdp (default), rollout, or gamma                                                                                                                                                                                                                                       
+    gpu=$2 # GPU to be used by the simulator and the planner. Default: 0                                                                       
+    launch_sim=$3 # whether to launch the summit simulator with the planner. Default: 1                                                                                                                                                                                         
+    record_bags=$4 # whether to record ros bags for the episodes. Default: 0                                                                                                                                              
+    s=$5 # start episode. Default:0                                                                                                                                                   
+    e=$6 # end episode (inclusive). Default: 0                                                                                                                                                                                                                                                                                                                                 
+    port=$7 # SUMMIT port. Default: 2000                                                           
 ```
-./experiment_summit.sh 0 0 9 2000
-```
-means to run 10 episodes with GPU 0 using SUMMIT port (CARLA port) 2000.
+Note:
 
-`experiment_summit.sh` also provides two optional flags:
+By setting `launch_sim` to `0`, `experiment_summit.sh` will not launch SUMMIT. This requires SUMMIT to be running seperately.
 
-By setting `launch_sim` to `1`, `experiment_summit.sh` will launch the simulator before running the planner.
-By setting it to `0`, `experiment_summit.sh` will not launch SUMMIT. This requires SUMMIT to be running externally.
-
-By setting `record_bag` to 1, `experiment_summit.sh` will record a ROS bag for each trials it executes. 
+By setting `record_bags` to 1, `experiment_summit.sh` will record a ROS bag for each trials it executes. 
 
 # 2. Usage in a Server
 We have provided dockers images to conveniently launch Context-POMDP in servers for batch experiments without the need to setup independencies in the actual system.
