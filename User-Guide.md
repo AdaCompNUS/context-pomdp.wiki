@@ -8,17 +8,21 @@ cd ~/catkin_ws/src/scripts
 
 The `experiment_summit.sh` script supports the following arguments:
 ```bash
-    mode=$1 # driving mode: joint_pomdp (default), rollout, or gamma                                                                                                                                                                                                                                       
-    gpu=$2 # GPU to be used by the simulator and the planner. Default: 0                                                                       
-    launch_sim=$3 # whether to launch the summit simulator with the planner. Default: 1                                                                                                                                                                                         
-    record_bags=$4 # whether to record ros bags for the episodes. Default: 0                                                                                                                                              
-    s=$5 # start episode. Default:0                                                                                                                                                   
-    e=$6 # end episode (inclusive). Default: 0                                                                                                                                                                                                                                                                                                                                 
-    port=$7 # SUMMIT port. Default: 2000                                                           
+mode=$1 # driving mode: joint_pomdp (default), rollout, or gamma                                                                                                                                                                                                                                       
+gpu=$2 # GPU to be used by the simulator and the planner. Default: 0                                                                       
+launch_sim=$3 # whether to launch the summit simulator with the planner. Default: 1                                                                                                                                                                                         
+record_bags=$4 # whether to record ros bags for the episodes. Default: 0                                                                                                                                              
+s=$5 # start episode. Default:0                                                                                                                                                   
+e=$6 # end episode (inclusive). Default: 0                                                                                                                                                                                                                                                                                                                                 
+port=$7 # SUMMIT port. Default: 2000                                                           
+```
+An example usage could be:
+```bash
+bash experiment_summit.sh joint_pomdp 0 1 0 0 0 2000
 ```
 Note:
 
-By setting `launch_sim` to `0`, `experiment_summit.sh` will not launch SUMMIT. This requires SUMMIT to be running seperately.
+By setting `launch_sim` to `0`, `experiment_summit.sh` will not launch SUMMIT. This requires SUMMIT to be running separately.
 
 By setting `record_bags` to 1, `experiment_summit.sh` will record a ROS bag for each trials it executes. 
 
