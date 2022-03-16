@@ -1,4 +1,5 @@
 ### 1 Pre-requisites
+**NOTE** The software has only been tested on Ubuntu.
 Install [CUDA 10.0](https://developer.nvidia.com/cuda-10.0-download-archive) (Note: you need to follow the [official guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a successful installation.)
 
 ### 2 Setup Dependencies
