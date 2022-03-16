@@ -64,5 +64,24 @@ For now, the current implementation explicitly uses this `~/summit` to find the 
 
 ---
 
+### 4 Customize the Motion Prediction Model
+The motion model used by Context-POMDP is specified in the step function:
+https://github.com/AdaCompNUS/context-pomdp/blob/6e4552c72cac3fe7b4c9f45e4bfa69a550379456/car_hyp_despot/src/planner/context_pomdp.cpp#L375-L389
+
+Our code uses GAMMA as the motion model. However, you can freely modify the step function to use another motion model. The code structure should be kept as:
+```cpp
+bool ContextPomdp::Step(State &state_, double rNum, int action, double &reward,
+		uint64_t &obs) const {
+    ...
+    for (int i = 0; i < state.num; i++) 
+        YourMotionModel(state.agents[i], rNum); \\ update state of each exo-vehicle
+    ...
+}
+```
+where your `YourMotionModel` should be implemented as a function with the following interface:
+```cpp
+    bool YourMotionModel(AgentStruct& agent_state, double rNum);
+```
+The function should update the agent state in place. If the model is stochastic, use `rNum` as the random seed.
 
 
